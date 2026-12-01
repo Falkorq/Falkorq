@@ -1,13 +1,13 @@
 {
- "key": "e4b84687",
+ "key": "2fcb8015",
  "stars": 0,
- "contributions": 760,
+ "contributions": 761,
  "repos": 4,
  "followers": 1,
  "languages": [
   [
    "Python",
-   921657
+   927765
   ],
   [
    "JavaScript",
@@ -106,9 +106,13 @@
    {
     "c": 28,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -116,19 +120,30 @@
   ]
  ],
  "streak": {
-  "current": 7,
-  "longest": 7
+  "current": 8,
+  "longest": 8
  },
  "pins": [],
  "all": [
   {
    "name": "Telefy",
    "url": "https://github.com/Falkorq/Telefy",
-   "text": "",
+   "text": "Self-hosted Spotify → Telegram music bot: playlists and likes become beautiful cards + audio. Python, aiogram, SQLite, yt-dlp.",
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "aiogram",
+    "docker",
+    "music",
+    "music-bot",
+    "python",
+    "self-hosted",
+    "spotify",
+    "sqlite",
+    "telegram",
+    "yt-dlp"
+   ]
   },
   {
    "name": "Falkorq",
