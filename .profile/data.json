@@ -1,9 +1,9 @@
 {
- "key": "40586679",
+ "key": "d9dffc3b",
  "stars": 0,
  "contributions": 828,
  "repos": 4,
- "followers": 1,
+ "followers": 2,
  "languages": [
   [
    "Python",
@@ -23,43 +23,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 13,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 94,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 197,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 37,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 25,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 46,
@@ -131,8 +94,21 @@
    {
     "c": 0,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
