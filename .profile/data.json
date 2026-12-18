@@ -1,25 +1,29 @@
 {
- "key": "aa3dbec2",
+ "key": "5b25d6c7",
  "stars": 0,
- "contributions": 969,
- "repos": 4,
+ "contributions": 986,
+ "repos": 10,
  "followers": 2,
  "languages": [
   [
    "Python",
-   927765
+   4456818
+  ],
+  [
+   "TypeScript",
+   1913516
   ],
   [
    "JavaScript",
-   78959
-  ],
-  [
-   "HTML",
-   54252
+   457284
   ],
   [
    "CSS",
-   25410
+   351630
+  ],
+  [
+   "HTML",
+   205966
   ]
  ],
  "days": [
@@ -30,7 +34,7 @@
     "today": false
    },
    {
-    "c": 28,
+    "c": 26,
     "day": 30,
     "today": false
    },
@@ -121,18 +125,220 @@
    {
     "c": 6,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 19,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 8
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "nyan-message",
+   "url": "https://github.com/Falkorq/nyan-message",
+   "text": "Telegram Business bot for message history, edit diffs, deletion alerts and chat stats, with Mini App and web view. Python, SQLite.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "aes-gcm",
+    "analytics",
+    "playwright",
+    "python",
+    "self-hosted",
+    "sqlite",
+    "telegram-bot",
+    "telegram-business",
+    "telegram-mini-app"
+   ]
+  },
+  {
+   "name": "stars-access",
+   "url": "https://github.com/Falkorq/stars-access",
+   "text": "Telegram Stars bot for paid private channels and VIP bundles: 8 languages, promos, win-back nudges and SQLite backups. Python, aiogram.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "aiogram",
+    "deepseek",
+    "docker",
+    "i18n",
+    "python",
+    "self-hosted",
+    "sqlite",
+    "subscriptions",
+    "telegram-bot",
+    "telegram-stars"
+   ]
+  },
+  {
+   "name": "Telefy",
+   "url": "https://github.com/Falkorq/Telefy",
+   "text": "Self-hosted Spotify → Telegram music bot: playlists and likes become beautiful cards + audio. Python, aiogram, SQLite, yt-dlp.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "aiogram",
+    "docker",
+    "music",
+    "music-bot",
+    "python",
+    "self-hosted",
+    "spotify",
+    "sqlite",
+    "telegram",
+    "yt-dlp"
+   ]
+  },
+  {
+   "name": "server-monitor",
+   "url": "https://github.com/Falkorq/server-monitor",
+   "text": "Telegram VPS monitor for one or two Linux servers: Material 3 PNG cards, live menus and agentless SSH checks. Python, Pillow, SQLite.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "material-3",
+    "monitoring",
+    "pillow",
+    "pm2",
+    "python",
+    "self-hosted",
+    "sqlite",
+    "ssh",
+    "telegram-bot",
+    "vps"
+   ]
+  },
+  {
+   "name": "falkorq-moe",
+   "url": "https://github.com/Falkorq/falkorq-moe",
+   "text": "Personal site on Material 3 Expressive: static HTML, CSS tokens and vanilla JS with mobile gestures and Playwright tests.",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": [
+    "accessibility",
+    "html-css",
+    "lighthouse",
+    "material-3",
+    "personal-website",
+    "playwright",
+    "portfolio",
+    "vanilla-js"
+   ]
+  },
+  {
+   "name": "astrea-docs",
+   "url": "https://github.com/Falkorq/astrea-docs",
+   "text": "Architecture, caching and SSR notes for Astrea Hub (astreahub.com). Public docs only, source code stays private.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "architecture",
+    "caching",
+    "caddy",
+    "documentation",
+    "nextjs",
+    "payload-cms",
+    "postgresql",
+    "redis",
+    "ssr",
+    "system-design"
+   ]
+  }
+ ],
  "all": [
+  {
+   "name": "astrea-docs",
+   "url": "https://github.com/Falkorq/astrea-docs",
+   "text": "Architecture, caching and SSR notes for Astrea Hub (astreahub.com). Public docs only, source code stays private.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "architecture",
+    "caching",
+    "caddy",
+    "documentation",
+    "nextjs",
+    "payload-cms",
+    "postgresql",
+    "redis",
+    "ssr",
+    "system-design"
+   ]
+  },
+  {
+   "name": "server-monitor",
+   "url": "https://github.com/Falkorq/server-monitor",
+   "text": "Telegram VPS monitor for one or two Linux servers: Material 3 PNG cards, live menus and agentless SSH checks. Python, Pillow, SQLite.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "material-3",
+    "monitoring",
+    "pillow",
+    "pm2",
+    "python",
+    "self-hosted",
+    "sqlite",
+    "ssh",
+    "telegram-bot",
+    "vps"
+   ]
+  },
+  {
+   "name": "stars-access",
+   "url": "https://github.com/Falkorq/stars-access",
+   "text": "Telegram Stars bot for paid private channels and VIP bundles: 8 languages, promos, win-back nudges and SQLite backups. Python, aiogram.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "aiogram",
+    "deepseek",
+    "docker",
+    "i18n",
+    "python",
+    "self-hosted",
+    "sqlite",
+    "subscriptions",
+    "telegram-bot",
+    "telegram-stars"
+   ]
+  },
+  {
+   "name": "catgirl-userbot",
+   "url": "https://github.com/Falkorq/catgirl-userbot",
+   "text": "Yuki, a self-hosted AI catgirl for Telegram. Thread-aware replies, private chat memory, stickers, proactive conversations and group moderation. Built with TypeScript, OpenClaw and GramJS.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "ai-assistant",
+    "catgirl",
+    "chatbot",
+    "gramjs",
+    "moderation",
+    "mtproto",
+    "nodejs",
+    "openclaw",
+    "openclaw-plugin",
+    "self-hosted"
+   ]
+  },
   {
    "name": "Telefy",
    "url": "https://github.com/Falkorq/Telefy",
@@ -172,13 +378,58 @@
    "topics": []
   },
   {
+   "name": "nyan-message",
+   "url": "https://github.com/Falkorq/nyan-message",
+   "text": "Telegram Business bot for message history, edit diffs, deletion alerts and chat stats, with Mini App and web view. Python, SQLite.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "aes-gcm",
+    "analytics",
+    "playwright",
+    "python",
+    "self-hosted",
+    "sqlite",
+    "telegram-bot",
+    "telegram-business",
+    "telegram-mini-app"
+   ]
+  },
+  {
    "name": "nyaaa-moe",
    "url": "https://github.com/Falkorq/nyaaa-moe",
-   "text": "",
+   "text": "La Soleil night cafe: catgirl quizzes, server-verified certificates, and Groq cat-voice translator on Cloudflare Workers + D1.",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
-   "topics": []
+   "topics": [
+    "cloudflare-d1",
+    "cloudflare-workers",
+    "edge-computing",
+    "groq",
+    "interactive-web",
+    "quiz",
+    "vanilla-js"
+   ]
+  },
+  {
+   "name": "falkorq-moe",
+   "url": "https://github.com/Falkorq/falkorq-moe",
+   "text": "Personal site on Material 3 Expressive: static HTML, CSS tokens and vanilla JS with mobile gestures and Playwright tests.",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": [
+    "accessibility",
+    "html-css",
+    "lighthouse",
+    "material-3",
+    "personal-website",
+    "playwright",
+    "portfolio",
+    "vanilla-js"
+   ]
   }
  ]
 }
