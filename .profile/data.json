@@ -1,5 +1,5 @@
 {
- "key": "3ac81bab",
+ "key": "193071ac",
  "stars": 0,
  "contributions": 1014,
  "repos": 10,
@@ -110,9 +110,13 @@
    {
     "c": 11,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
