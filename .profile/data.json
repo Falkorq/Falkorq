@@ -1,5 +1,5 @@
 {
- "key": "554df86e",
+ "key": "aca44931",
  "stars": 0,
  "contributions": 1061,
  "repos": 10,
@@ -120,15 +120,19 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 11
  },
  "pins": [
